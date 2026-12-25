@@ -799,3 +799,133 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
 .hero-art .orbit-three{z-index:0}
 .hero-art .art-core{z-index:2}
 .hero-art .float-card{z-index:3}
+
+
+/* VERSION 1.6 — one shared orbit stage keeps all rings, logo and cards concentric */
+.hero-art{
+  display:grid;
+  place-items:center;
+}
+.hero-art .orbit-stage{
+  position:relative;
+  width:420px;
+  height:420px;
+  flex:0 0 auto;
+  display:block;
+  margin:0 auto;
+}
+.hero-art .orbit-stage .orbit{
+  position:absolute;
+  left:50%;
+  top:50%;
+  display:block;
+  box-sizing:border-box;
+  margin:0;
+  border-radius:50%;
+  background:transparent;
+  transform:translate(-50%,-50%);
+  pointer-events:none;
+}
+.hero-art .orbit-stage .orbit-one{width:330px;height:330px}
+.hero-art .orbit-stage .orbit-two{width:280px;height:280px}
+.hero-art .orbit-stage .orbit-three{width:225px;height:225px}
+.hero-art .orbit-stage .art-core{
+  position:absolute;
+  left:50%;
+  top:50%;
+  width:104px;
+  height:104px;
+  margin:0;
+  transform:translate(-50%,-50%);
+}
+.hero-art .orbit-stage .float-card{
+  position:absolute;
+  left:50%;
+  top:50%;
+  margin:0;
+  width:132px;
+  min-width:132px;
+  height:58px;
+  min-height:58px;
+  transform-origin:center;
+  animation:featureOrbitDesktop 30s linear infinite !important;
+  will-change:transform;
+}
+.hero-art .orbit-stage .card-heart{animation-delay:0s !important}
+.hero-art .orbit-stage .card-child{animation-delay:-10s !important}
+.hero-art .orbit-stage .card-lungs{animation-delay:-20s !important}
+@keyframes featureOrbitDesktop{
+  from{transform:translate(-50%,-50%) rotate(0deg) translateX(135px) rotate(0deg)}
+  to{transform:translate(-50%,-50%) rotate(360deg) translateX(135px) rotate(-360deg)}
+}
+.hero-art .art-caption{
+  position:absolute;
+  left:50%;
+  bottom:4px;
+  transform:translateX(-50%);
+  width:max-content;
+  white-space:nowrap;
+}
+@media(max-width:760px){
+  .hero-art{
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    align-items:center;
+    width:100%;
+    max-width:360px;
+    height:380px;
+    margin:24px auto 28px;
+    overflow:visible;
+  }
+  .hero-art .orbit-stage{
+    width:340px;
+    height:340px;
+    max-width:100%;
+    margin:0 auto;
+  }
+  .hero-art .orbit-stage .orbit-one{width:270px;height:270px}
+  .hero-art .orbit-stage .orbit-two{width:230px;height:230px}
+  .hero-art .orbit-stage .orbit-three{width:188px;height:188px}
+  .hero-art .orbit-stage .art-core{
+    width:92px;
+    height:92px;
+  }
+  .hero-art .orbit-stage .tree{font-size:52px}
+  .hero-art .orbit-stage .cross{right:12px;top:9px;font-size:23px}
+  .hero-art .orbit-stage .float-card{
+    width:112px;
+    min-width:112px;
+    height:54px;
+    min-height:54px;
+    padding:7px 8px;
+    gap:6px;
+  }
+  .hero-art .art-caption{
+    position:relative;
+    left:auto;
+    bottom:auto;
+    transform:none;
+    margin-top:-3px;
+    font-size:11px;
+  }
+  @keyframes featureOrbitDesktop{
+    from{transform:translate(-50%,-50%) rotate(0deg) translateX(108px) rotate(0deg)}
+    to{transform:translate(-50%,-50%) rotate(360deg) translateX(108px) rotate(-360deg)}
+  }
+}
+@media(max-width:380px){
+  .hero-art{height:350px}
+  .hero-art .orbit-stage{width:310px;height:310px}
+  .hero-art .orbit-stage .orbit-one{width:250px;height:250px}
+  .hero-art .orbit-stage .orbit-two{width:214px;height:214px}
+  .hero-art .orbit-stage .orbit-three{width:176px;height:176px}
+  .hero-art .orbit-stage .float-card{width:106px;min-width:106px}
+  @keyframes featureOrbitDesktop{
+    from{transform:translate(-50%,-50%) rotate(0deg) translateX(98px) rotate(0deg)}
+    to{transform:translate(-50%,-50%) rotate(360deg) translateX(98px) rotate(-360deg)}
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-art .orbit-stage .float-card{animation:none !important}
+}
