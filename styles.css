@@ -1457,3 +1457,77 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
 @media(prefers-reduced-motion:reduce){
   .dna-helix{animation:none}
 }
+
+
+/* VERSION 2.0 — return to Life Tree sage palette and present a recognisable DNA helix */
+.hero{
+  background:#edf3e9;
+  color:#263e35;
+}
+.hero:after{
+  background:linear-gradient(135deg,#dce9d4 0%,#f3f4e9 72%);
+  opacity:.82;
+}
+.hero .eyebrow{color:#65856d}
+.hero .eyebrow span{background:#8cae83}
+.hero h1{color:#263e35}
+.hero h1 em{color:#678a69}
+.hero-lede{color:#5f7170}
+.hero .button-primary{background:#173640;box-shadow:0 10px 24px #17364020}
+.hero .button-quiet{color:#36524d}
+.hero-features{gap:clamp(20px,3vw,42px)}
+.hero-feature{color:#355448}
+.feature-symbol{
+  color:#527d5c;
+  border-color:#ffffffa8;
+  background:linear-gradient(145deg,#ffffffa8,#e3eddd9c);
+  box-shadow:0 8px 22px #476a4b12,inset 0 1px 0 #ffffff;
+}
+.hero-feature small{color:#687c70}
+.hero-visual{
+  min-height:520px;
+  background:
+    radial-gradient(ellipse at 50% 45%,#ffffffa8 0%,#e6efdf70 42%,transparent 74%),
+    linear-gradient(145deg,#e1ecd9,#f2f3e9 78%);
+  border:1px solid #ffffffb5;
+  box-shadow:inset 0 1px 0 #ffffff,0 22px 55px #466a4b12;
+}
+.visual-glow{
+  width:430px;
+  height:430px;
+  background:radial-gradient(circle,#ffffffa8 0%,#dce9d455 48%,transparent 74%);
+  filter:blur(8px);
+}
+.dna-helix{
+  width:min(390px,76%);
+  height:470px;
+  overflow:visible;
+  filter:drop-shadow(0 12px 16px #466a4b20);
+  animation:dnaDrift 8s ease-in-out infinite;
+}
+.dna-strand{stroke-width:13}
+.dna-rungs{opacity:.95}
+.visual-label{
+  border-color:#ffffffd9;
+  background:#ffffffc9;
+  color:#365448;
+  box-shadow:0 8px 24px #466a4b12,inset 0 1px 0 #fff;
+}
+.visual-label span{color:#668f69}
+.hero-bottom{color:#718276}
+@media(max-width:760px){
+  .hero{background:#edf3e9}
+  .hero:after{background:linear-gradient(145deg,#dce9d4,#f3f4e9 75%)}
+  .hero-visual{
+    min-height:340px;
+    background:
+      radial-gradient(ellipse at 50% 45%,#ffffffb0 0%,#e6efdf78 44%,transparent 76%),
+      linear-gradient(145deg,#e1ecd9,#f2f3e9 78%);
+  }
+  .dna-helix{width:250px;height:310px}
+  .visual-glow{width:280px;height:280px}
+}
+@media(max-width:390px){
+  .hero-visual{height:300px;min-height:300px}
+  .dna-helix{width:220px;height:280px}
+}
