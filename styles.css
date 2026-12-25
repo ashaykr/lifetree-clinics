@@ -2142,3 +2142,14 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
 @media(prefers-reduced-motion:reduce){
   .organic-art{animation:none !important}
 }
+
+/* VERSION 2.8 — Life Tree identity and individual clinic service marks */
+.brand-mark.tree-mark{background:#edf3e9;color:#39734d;overflow:hidden}
+.brand-mark.tree-mark svg{width:34px;height:34px;display:block}
+.clinic-symbol.unit-logo{display:grid;place-items:center}
+.clinic-symbol.unit-logo svg{display:block;width:34px;height:34px}
+.clinic-card.cardio .clinic-symbol.unit-logo{color:#b85d58}
+.clinic-card.pedia .clinic-symbol.unit-logo{color:#7a9b70}
+.clinic-card.ortho .clinic-symbol.unit-logo{color:#b58c4d}
+.clinic-card.pulmo .clinic-symbol.unit-logo{color:#6d9a9a}
+.clinic-label{letter-spacing:.13em;font-weight:800}
