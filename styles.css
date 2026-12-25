@@ -2256,3 +2256,7 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
   .hero-visual{max-width:310px!important}
   .hero-visual .organic-art{max-width:310px!important}
 }
+
+/* VERSION 3.0.2 — direct image rendering for clinic logos */
+img.specialty-logo{display:block!important;width:76px!important;height:76px!important;min-width:76px!important;object-fit:contain!important;background:none!important;border-radius:50%;visibility:visible!important;opacity:1!important}
+@media(max-width:760px){img.specialty-logo{width:66px!important;height:66px!important;min-width:66px!important}}
