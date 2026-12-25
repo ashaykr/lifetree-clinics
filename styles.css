@@ -929,3 +929,195 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
 @media(prefers-reduced-motion:reduce){
   .hero-art .orbit-stage .float-card{animation:none !important}
 }
+
+
+/* VERSION 1.7 — replace orbiting tiles with calm floating glassmorphism cards */
+.hero-art .orbit-stage{
+  position:relative;
+  width:420px;
+  height:420px;
+  flex:0 0 auto;
+  margin:0 auto;
+  isolation:isolate;
+}
+.hero-art .orbit-stage::before,
+.hero-art .orbit-stage::after{
+  content:"";
+  position:absolute;
+  left:50%;
+  top:50%;
+  border-radius:50%;
+  pointer-events:none;
+  z-index:0;
+  transform:translate(-50%,-50%);
+}
+.hero-art .orbit-stage::before{
+  width:310px;
+  height:310px;
+  background:radial-gradient(circle,#dcebd3a8 0%,#e9f1df55 48%,transparent 72%);
+  filter:blur(8px);
+}
+.hero-art .orbit-stage::after{
+  width:220px;
+  height:220px;
+  border:1px solid #ffffffa8;
+  box-shadow:0 0 50px #ffffff55,inset 0 0 35px #ffffff35;
+}
+.hero-art .orbit-stage .orbit{display:none !important}
+.hero-art .orbit-stage .art-core{
+  position:absolute;
+  left:50%;
+  top:50%;
+  z-index:2;
+  width:116px;
+  height:116px;
+  margin:0;
+  transform:translate(-50%,-50%);
+  box-shadow:0 18px 45px #315d3d1c,0 0 0 12px #ffffff50;
+}
+.hero-art .orbit-stage .tree{font-size:62px}
+.hero-art .orbit-stage .cross{right:14px;top:11px}
+.hero-art .orbit-stage .float-card{
+  position:absolute;
+  z-index:3;
+  display:flex;
+  align-items:center;
+  box-sizing:border-box;
+  width:184px;
+  min-width:184px;
+  height:76px;
+  min-height:76px;
+  padding:13px 15px;
+  gap:12px;
+  border:1px solid #ffffffc9;
+  border-radius:16px;
+  background:linear-gradient(135deg,#ffffffd9 0%,#f7fbf4b8 100%);
+  -webkit-backdrop-filter:blur(18px) saturate(145%);
+  backdrop-filter:blur(18px) saturate(145%);
+  box-shadow:0 12px 32px #31533b18,inset 0 1px 0 #ffffff;
+  animation:glassCardFloat 6.5s ease-in-out infinite !important;
+  transition:box-shadow .3s ease,border-color .3s ease;
+  will-change:transform;
+}
+.hero-art .orbit-stage .float-card>span{
+  display:grid;
+  place-items:center;
+  flex:0 0 38px;
+  width:38px;
+  height:38px;
+  border-radius:12px;
+  background:#eaf2e5d9;
+  color:#628a64;
+  font-size:23px;
+}
+.hero-art .orbit-stage .card-heart>span{background:#f7ebed;color:#a76e7a}
+.hero-art .orbit-stage .card-lungs>span{background:#f4f0e5;color:#a48651}
+.hero-art .orbit-stage .float-card b{
+  display:block;
+  color:#233b35;
+  font:700 12px/1.25 Inter,Arial,sans-serif;
+  white-space:nowrap;
+}
+.hero-art .orbit-stage .float-card small{
+  display:block;
+  margin-top:4px;
+  color:#839087;
+  font:400 10px/1.25 Inter,Arial,sans-serif;
+  white-space:nowrap;
+}
+.hero-art .orbit-stage .card-heart{
+  top:17%;
+  right:0;
+  animation-delay:-1.2s !important;
+}
+.hero-art .orbit-stage .card-child{
+  top:52%;
+  left:0;
+  animation-delay:-3.4s !important;
+}
+.hero-art .orbit-stage .card-lungs{
+  right:0;
+  bottom:9%;
+  animation-delay:-5.1s !important;
+}
+@keyframes glassCardFloat{
+  0%,100%{transform:translate3d(0,0,0)}
+  50%{transform:translate3d(0,-10px,0)}
+}
+.hero-art .art-caption{
+  z-index:4;
+  color:#718674;
+}
+@media(max-width:760px){
+  .hero-art{
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    align-items:center;
+    width:100%;
+    max-width:360px;
+    height:350px;
+    margin:22px auto 28px;
+    overflow:visible;
+  }
+  .hero-art .orbit-stage{
+    width:340px;
+    max-width:100%;
+    height:320px;
+    flex:0 0 320px;
+  }
+  .hero-art .orbit-stage::before{width:260px;height:260px}
+  .hero-art .orbit-stage::after{width:190px;height:190px}
+  .hero-art .orbit-stage .art-core{
+    width:94px;
+    height:94px;
+  }
+  .hero-art .orbit-stage .tree{font-size:51px}
+  .hero-art .orbit-stage .cross{right:10px;top:8px;font-size:21px}
+  .hero-art .orbit-stage .float-card{
+    width:154px;
+    min-width:154px;
+    height:66px;
+    min-height:66px;
+    padding:10px 11px;
+    gap:9px;
+    border-radius:13px;
+  }
+  .hero-art .orbit-stage .float-card>span{
+    flex-basis:32px;
+    width:32px;
+    height:32px;
+    border-radius:10px;
+    font-size:20px;
+  }
+  .hero-art .orbit-stage .float-card b{font-size:11px}
+  .hero-art .orbit-stage .float-card small{font-size:9px}
+  .hero-art .orbit-stage .card-heart{top:3%;right:0}
+  .hero-art .orbit-stage .card-child{top:42%;left:0}
+  .hero-art .orbit-stage .card-lungs{right:0;bottom:3%}
+  .hero-art .art-caption{
+    position:relative;
+    left:auto;
+    bottom:auto;
+    transform:none;
+    margin-top:0;
+    font-size:11px;
+  }
+}
+@media(max-width:380px){
+  .hero-art{height:330px}
+  .hero-art .orbit-stage{width:310px;height:300px;flex-basis:300px}
+  .hero-art .orbit-stage .float-card{width:143px;min-width:143px}
+  .hero-art .orbit-stage .card-heart{top:2%}
+  .hero-art .orbit-stage .card-child{top:41%}
+  .hero-art .orbit-stage .card-lungs{bottom:2%}
+}
+@media(hover:hover) and (pointer:fine){
+  .hero-art .orbit-stage .float-card:hover{
+    border-color:#ffffff;
+    box-shadow:0 18px 38px #31533b25,inset 0 1px 0 #ffffff;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-art .orbit-stage .float-card{animation:none !important}
+}
