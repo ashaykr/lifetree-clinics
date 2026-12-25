@@ -376,3 +376,27 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
     box-shadow:0 4px 16px #193c2b08;
   }
 }
+
+/* Temporary deployment/version check banner — remove after verification */
+.site-version-banner{
+  min-height:28px;
+  padding:7px 12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  background:#e8f1df;
+  color:#315b3c;
+  border-bottom:1px solid #d4e3cc;
+  font:700 9px/1.3 Inter,Arial,sans-serif;
+  letter-spacing:.12em;
+  text-align:center;
+}
+.version-dot{
+  width:7px;
+  height:7px;
+  flex:0 0 7px;
+  border-radius:50%;
+  background:#4e9860;
+  box-shadow:0 0 0 3px #4e98601c;
+}
