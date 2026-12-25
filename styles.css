@@ -2196,3 +2196,16 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
  .diagnostic-strip strong{font-size:11px}
  .diagnostic-icon{font-size:24px}
 }
+
+/* VERSION 3.0 — use the supplied official Life Tree and unit artwork */
+.brand.official-brand{display:flex;align-items:center;gap:0;flex:0 1 auto}
+.official-brand img{display:block;width:250px;max-width:100%;height:58px;object-fit:contain;object-position:left center}
+.footer .official-brand img{width:270px;height:90px;object-position:left center}
+.clinic-symbol.unit-logo{width:76px;height:76px;min-width:76px;border-radius:50%;background:transparent!important;overflow:visible;display:block}
+.specialty-logo{display:block;width:76px;height:76px;background-image:url("assets/specialty-logos-strip.webp");background-repeat:no-repeat;background-size:400% 100%;background-position:0% center}
+.specialty-logo.logo-cardio{background-position:0% center}
+.specialty-logo.logo-ortho{background-position:33.333% center}
+.specialty-logo.logo-pedia{background-position:66.666% center}
+.specialty-logo.logo-pulmo{background-position:100% center}
+@media(max-width:1000px){.official-brand img{width:210px;height:52px}}
+@media(max-width:760px){.official-brand img{width:190px;height:48px}.footer .official-brand img{width:230px;height:76px}.clinic-symbol.unit-logo,.specialty-logo{width:66px;height:66px;min-width:66px}}
