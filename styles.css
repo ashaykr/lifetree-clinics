@@ -85,3 +85,35 @@ h1 em,h2 em{font-family:var(--serif);font-weight:400;color:#678a69;letter-spacin
 .hours-section{padding:75px 0}.hours-row{grid-template-columns:1fr 1fr}.hours-row i{grid-column:1/-1;text-align:left;margin-top:-5px}
 .visit{padding-top:75px;padding-bottom:75px}.footer{padding:40px 7vw 25px}.footer-bottom{flex-direction:column}.visit-actions{align-items:flex-start;flex-direction:column;gap:14px}}
 @media(max-width:420px){.clinic-grid{grid-template-columns:1fr}.clinic-card{min-height:300px}.hero-art{transform:translateX(50%) scale(.65);bottom:35px}.hero{min-height:790px}.hero-actions{gap:12px}.button{padding:14px 16px}.brand-copy strong{font-size:13px}.brand-copy small{font-size:6px}}
+
+
+/* Apple-inspired motion: subtle, scroll-led and accessible */
+html{scroll-behavior:smooth}
+.site-header{transition:height .35s ease,box-shadow .35s ease,background .35s ease}
+.site-header.scrolled{height:72px;box-shadow:0 8px 28px #102b3610;background:#ffffffed;backdrop-filter:blur(14px)}
+.hero-content>*{animation:heroEnter .85s cubic-bezier(.2,.75,.25,1) both}
+.hero-content .eyebrow{animation-delay:.05s}
+.hero-content h1{animation-delay:.14s}
+.hero-content .hero-lede{animation-delay:.23s}
+.hero-content .hero-actions{animation-delay:.32s}
+.hero-content .hero-proof{animation-delay:.42s}
+.hero-art{animation:artEnter 1.2s cubic-bezier(.16,.75,.25,1) .15s both}
+.float-card{animation:floatIn .8s cubic-bezier(.2,.75,.25,1) both, gentleFloat 6s ease-in-out 1s infinite}
+.card-heart{animation-delay:.35s,1s}.card-child{animation-delay:.5s,1.4s}.card-lungs{animation-delay:.65s,1.8s}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+.reveal[data-delay="1"]{transition-delay:.12s}.reveal[data-delay="2"]{transition-delay:.24s}.reveal[data-delay="3"]{transition-delay:.36s}
+.clinic-card{will-change:transform}.clinic-card:hover{transform:translateY(-9px) scale(1.012)}
+.doctor-row{transition:background .35s ease,padding .35s ease}
+.doctor-row:hover{background:#f8faf6;padding-left:12px;padding-right:12px}
+.round-arrow{transition:transform .3s ease,background .3s ease,color .3s ease}
+.doctor-row:hover .round-arrow{transform:rotate(45deg);background:#173640;color:white}
+.button,.text-link,.nav a{transition:color .25s ease,background .25s ease,transform .25s ease}
+.map-pin{animation:pinPulse 2.8s ease-in-out infinite}
+@keyframes heroEnter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes artEnter{from{opacity:0;transform:translate3d(0,35px,0) scale(.92)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+@keyframes floatIn{from{opacity:0}to{opacity:1}}
+@keyframes gentleFloat{0%,100%{translate:0 0}50%{translate:0 -8px}}
+@keyframes pinPulse{0%,100%{box-shadow:0 7px 20px #17364044,0 0 0 0 #6d987455}50%{box-shadow:0 7px 20px #17364044,0 0 0 12px #6d987400}}
+@media(max-width:760px){.site-header.scrolled{height:64px}.hero-art{animation:none}.float-card{animation:floatIn .8s both}.doctor-row:hover{padding-left:0;padding-right:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
