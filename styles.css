@@ -321,3 +321,22 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
   .card-heart{top:18px;right:-2px}
   .card-lungs{right:-2px;bottom:30px}
 }
+
+
+/* Snappier clinic-card hover: reveal stagger must not delay pointer feedback */
+.clinic-card.reveal.is-visible{
+  transition-delay:0s !important;
+}
+.clinic-card{
+  transition:transform .24s cubic-bezier(.2,.75,.25,1),border-color .2s ease,box-shadow .24s ease !important;
+  transform:translate3d(0,0,0) scale(1);
+  backface-visibility:hidden;
+}
+.clinic-card:hover,
+.clinic-card:focus-within{
+  transform:translate3d(0,-5px,0) scale(1.035);
+  box-shadow:0 14px 30px #193c2b16;
+}
+@media(prefers-reduced-motion:reduce){
+  .clinic-card{transition:none !important}
+}
