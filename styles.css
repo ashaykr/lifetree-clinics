@@ -2209,3 +2209,9 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
 .specialty-logo.logo-pulmo{background-position:100% center}
 @media(max-width:1000px){.official-brand img{width:210px;height:52px}}
 @media(max-width:760px){.official-brand img{width:190px;height:48px}.footer .official-brand img{width:230px;height:76px}.clinic-symbol.unit-logo,.specialty-logo{width:66px;height:66px;min-width:66px}}
+
+/* Final sizing for the wide official wordmark */
+.brand.official-brand{min-width:0}
+.official-brand img{width:160px;height:auto;max-height:66px;object-fit:contain;object-position:left center}
+.footer .official-brand img{width:230px;height:auto;max-height:110px}
+@media(max-width:760px){.official-brand img{width:125px;max-height:68px}.footer .official-brand img{width:210px;max-height:105px}}
