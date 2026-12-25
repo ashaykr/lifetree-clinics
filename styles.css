@@ -1616,3 +1616,77 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
   .hero-visual{height:315px}
   .hero-visual .dna-helix{width:220px;height:315px}
 }
+
+
+/* VERSION 2.2 — seamless floating medical cross; no frame or panel */
+.hero-visual{
+  position:relative !important;
+  z-index:1;
+  align-self:center;
+  display:flex !important;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  min-height:0 !important;
+  height:560px !important;
+  margin:0;
+  padding:0;
+  overflow:visible !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+}
+.hero-visual::before,.hero-visual::after{display:none !important}
+.hero-visual .cross-glow{
+  position:absolute;
+  z-index:0;
+  width:86%;
+  aspect-ratio:1;
+  border-radius:50%;
+  background:radial-gradient(circle,#dcebd5a8 0%,#e7efdf55 46%,transparent 73%);
+  filter:blur(20px);
+  pointer-events:none;
+}
+.hero-visual .hero-cross{
+  position:relative;
+  z-index:1;
+  display:block;
+  width:min(100%,540px);
+  height:auto;
+  max-height:100%;
+  object-fit:contain;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  mix-blend-mode:normal;
+  filter:drop-shadow(0 18px 24px #345a3d20);
+  animation:crossFloat 8s ease-in-out infinite;
+}
+@keyframes crossFloat{
+  0%,100%{transform:translateY(0) rotate(-1deg)}
+  50%{transform:translateY(-9px) rotate(1deg)}
+}
+@media(max-width:900px){
+  .hero-visual{height:470px !important}
+  .hero-visual .hero-cross{width:min(100%,440px)}
+}
+@media(max-width:760px){
+  .hero-visual{
+    width:100%;
+    max-width:520px;
+    height:320px !important;
+    min-height:0 !important;
+    margin:0 auto;
+  }
+  .hero-visual .cross-glow{width:78%;filter:blur(14px)}
+  .hero-visual .hero-cross{width:min(88%,360px);max-height:320px}
+}
+@media(max-width:390px){
+  .hero-visual{height:285px !important}
+  .hero-visual .hero-cross{width:min(90%,320px);max-height:285px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-visual .hero-cross{animation:none}
+}
