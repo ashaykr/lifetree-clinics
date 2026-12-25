@@ -733,3 +733,69 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
 @media(prefers-reduced-motion:reduce){
   .hero-art .float-card{animation:none !important;transform:translate(-50%,-50%) !important}
 }
+
+
+/* VERSION 1.5 — lighten the orbit rings and make them crisp at phone sizes */
+.hero-art .orbit-one{
+  width:270px;
+  height:270px;
+  border:1.35px solid #b2c9a9;
+  opacity:.72;
+}
+.hero-art .orbit-two{
+  width:232px;
+  height:232px;
+  border:1.5px dotted #a9c49f;
+  opacity:.78;
+}
+.hero-art .orbit-three{
+  width:190px;
+  height:190px;
+  border:1px dashed #c0d2b9;
+  opacity:.9;
+}
+@media(max-width:760px){
+  .hero-art .orbit-one{
+    width:224px;
+    height:224px;
+    border-width:1.25px;
+    border-color:#b5cbaa;
+    opacity:.78;
+  }
+  .hero-art .orbit-two{
+    width:188px;
+    height:188px;
+    border-width:1.5px;
+    border-color:#a9c69f;
+    border-style:dotted;
+    opacity:.88;
+  }
+  .hero-art .orbit-three{
+    width:150px;
+    height:150px;
+    border-width:1px;
+    border-color:#c2d5bb;
+    border-style:dashed;
+    opacity:.95;
+  }
+}
+@media(max-width:380px){
+  .hero-art .orbit-one{width:208px;height:208px}
+  .hero-art .orbit-two{width:174px;height:174px}
+  .hero-art .orbit-three{width:140px;height:140px}
+}
+/* Keep the ring strokes crisp and behind the moving tiles */
+.hero-art .orbit{
+  display:block;
+  box-sizing:border-box;
+  z-index:1;
+  background:transparent;
+  pointer-events:none;
+  border-radius:50%;
+  transform:translate3d(-50%,-50%,0);
+}
+.hero-art .orbit-one{z-index:0}
+.hero-art .orbit-two{z-index:0}
+.hero-art .orbit-three{z-index:0}
+.hero-art .art-core{z-index:2}
+.hero-art .float-card{z-index:3}
