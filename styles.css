@@ -492,3 +492,87 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
 @media(prefers-reduced-motion:reduce){
   .card-heart,.card-child{animation:none}
 }
+
+
+/* Version 1.3 — mobile hero tiles orbit the centre instead of bobbing vertically */
+@media(max-width:600px){
+  .hero-art{
+    position:relative;
+    display:block;
+    width:100%;
+    max-width:360px;
+    height:340px;
+    margin:24px auto 24px;
+    overflow:visible;
+  }
+  .hero-art .orbit-one{width:232px;height:232px}
+  .hero-art .orbit-two{width:184px;height:184px}
+  .hero-art .art-core{
+    position:absolute;
+    left:50%;
+    top:50%;
+    width:92px;
+    height:92px;
+    transform:translate(-50%,-50%);
+  }
+  .hero-art .tree{font-size:52px}
+  .hero-art .cross{right:12px;top:9px;font-size:23px}
+  .hero-art .float-card{
+    position:absolute;
+    left:50%;
+    top:50%;
+    width:126px;
+    min-width:126px;
+    height:58px;
+    min-height:58px;
+    padding:8px 10px;
+    gap:8px;
+    border-radius:9px;
+    transform:translate(-50%,-50%) rotate(0deg) translateX(116px) rotate(0deg);
+    transform-origin:center;
+    animation:heroOrbit 30s linear infinite !important;
+    box-shadow:0 8px 22px #3a5a4618;
+    z-index:3;
+  }
+  .hero-art .float-card>span{font-size:20px}
+  .hero-art .float-card b{font-size:10px}
+  .hero-art .float-card small{font-size:9px;margin-top:2px}
+  .hero-art .card-heart{animation-delay:0s !important}
+  .hero-art .card-child{animation-delay:-10s !important}
+  .hero-art .card-lungs{animation-delay:-20s !important}
+  .hero-art .art-caption{
+    bottom:-4px;
+    left:50%;
+    width:100%;
+    text-align:center;
+    transform:translateX(-50%);
+    white-space:nowrap;
+    z-index:4;
+  }
+  .hero-bottom{margin-top:20px}
+}
+@media(max-width:380px){
+  .hero-art{max-width:320px;height:320px}
+  .hero-art .orbit-one{width:205px;height:205px}
+  .hero-art .orbit-two{width:165px;height:165px}
+  .hero-art .float-card{
+    width:116px;
+    min-width:116px;
+    height:56px;
+    min-height:56px;
+    transform:translate(-50%,-50%) rotate(0deg) translateX(101px) rotate(0deg);
+  }
+}
+@keyframes heroOrbit{
+  from{transform:translate(-50%,-50%) rotate(0deg) translateX(116px) rotate(0deg)}
+  to{transform:translate(-50%,-50%) rotate(360deg) translateX(116px) rotate(-360deg)}
+}
+@media(max-width:380px){
+  @keyframes heroOrbit{
+    from{transform:translate(-50%,-50%) rotate(0deg) translateX(101px) rotate(0deg)}
+    to{transform:translate(-50%,-50%) rotate(360deg) translateX(101px) rotate(-360deg)}
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-art .float-card{animation:none !important;transform:translate(-50%,-50%) !important}
+}
