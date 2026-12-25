@@ -2215,3 +2215,10 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
 .official-brand img{width:160px;height:auto;max-height:66px;object-fit:contain;object-position:left center}
 .footer .official-brand img{width:230px;height:auto;max-height:110px}
 @media(max-width:760px){.official-brand img{width:125px;max-height:68px}.footer .official-brand img{width:210px;max-height:105px}}
+
+/* FIX: restore the desktop hero artwork; keep the deliberately clean mobile hero */
+@media (min-width:761px){
+  .hero-visual{display:flex!important;visibility:visible!important;opacity:1!important;min-height:420px}
+  .hero-visual .organic-art{display:block!important;visibility:visible!important;opacity:1!important;width:100%;max-width:560px;height:auto}
+}
+.specialty-logo{visibility:visible!important;opacity:1!important}
