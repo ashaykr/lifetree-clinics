@@ -117,3 +117,30 @@ html{scroll-behavior:smooth}
 @keyframes pinPulse{0%,100%{box-shadow:0 7px 20px #17364044,0 0 0 0 #6d987455}50%{box-shadow:0 7px 20px #17364044,0 0 0 12px #6d987400}}
 @media(max-width:760px){.site-header.scrolled{height:64px}.hero-art{animation:none}.float-card{animation:floatIn .8s both}.doctor-row:hover{padding-left:0;padding-right:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+/* Refined body typography: calmer, clearer and more premium */
+body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.hero-lede,.intro-grid p,.section-heading>p,.clinic-card>p,.doctor-main p,.visit-copy>p,.hours-inner>div:first-child>p{
+  font-family:Inter,"DM Sans",Arial,sans-serif;
+  font-size:14px;
+  line-height:1.8;
+  letter-spacing:-.012em;
+  color:#687873;
+}
+.clinic-card>p{font-size:13px;line-height:1.75;color:#718079;min-height:68px}
+.doctor-main p{font-size:12.5px;line-height:1.75;color:#718079;max-width:720px}
+.section-kicker,.clinic-label,.doctor-specialty,.eyebrow{
+  font-family:Inter,"DM Sans",Arial,sans-serif;
+  font-weight:700;
+  letter-spacing:.13em;
+}
+.clinic-label,.doctor-specialty{font-size:9px}
+.clinic-meta span,.doctor-time small,.address-details>span{font-size:9px;letter-spacing:.1em}
+.clinic-meta strong,.doctor-time strong{font-family:Inter,"DM Sans",Arial,sans-serif;font-weight:650;letter-spacing:-.02em}
+.nav,.announcement,.button,.text-link,.footer-bottom{font-family:Inter,"DM Sans",Arial,sans-serif}
+@media(max-width:760px){
+  .clinic-card>p{font-size:13px;min-height:0}
+  .doctor-main p{font-size:12px;line-height:1.7}
+  .hero-lede,.intro-grid p,.section-heading>p,.visit-copy>p{font-size:14px}
+}
