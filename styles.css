@@ -400,3 +400,19 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
   background:#4e9860;
   box-shadow:0 0 0 3px #4e98601c;
 }
+
+
+/* Make the temporary version marker clearly visible on desktop too */
+@media(min-width:761px){
+  .site-version-banner{
+    min-height:34px;
+    padding:9px 20px;
+    font-size:10px;
+    letter-spacing:.16em;
+  }
+  .version-dot{
+    width:8px;
+    height:8px;
+    flex-basis:8px;
+  }
+}
