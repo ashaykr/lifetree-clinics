@@ -576,3 +576,160 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
 @media(prefers-reduced-motion:reduce){
   .hero-art .float-card{animation:none !important;transform:translate(-50%,-50%) !important}
 }
+
+
+/* VERSION 1.4 — unified circular orbit on desktop and mobile */
+.hero-art{
+  --orbit-radius:132px;
+  isolation:isolate;
+}
+.hero-art .orbit{
+  position:absolute;
+  left:50%;
+  top:50%;
+  border-radius:50%;
+  pointer-events:none;
+  transform:translate(-50%,-50%);
+}
+.hero-art .orbit-one{
+  width:270px;
+  height:270px;
+  border:2px solid #9dbb91;
+  opacity:.9;
+}
+.hero-art .orbit-two{
+  width:232px;
+  height:232px;
+  border:2px dotted #9dbb91;
+  opacity:.8;
+}
+.hero-art .orbit-three{
+  width:190px;
+  height:190px;
+  border:1px dashed #b7cbb0;
+  opacity:.95;
+}
+.hero-art .art-core{
+  position:absolute;
+  left:50%;
+  top:50%;
+  width:104px;
+  height:104px;
+  transform:translate(-50%,-50%);
+  z-index:2;
+}
+.hero-art .tree{font-size:58px}
+.hero-art .cross{right:13px;top:10px;font-size:25px}
+.hero-art .float-card{
+  position:absolute;
+  left:50%;
+  top:50%;
+  z-index:3;
+  display:flex;
+  align-items:center;
+  box-sizing:border-box;
+  width:132px;
+  min-width:132px;
+  height:58px;
+  min-height:58px;
+  padding:8px 11px;
+  gap:8px;
+  border:1px solid #e5ecdf;
+  border-radius:11px;
+  background:linear-gradient(145deg,#fff 0%,#fbfdf9 100%);
+  box-shadow:0 8px 22px #294d3518;
+  transform-origin:center;
+  animation:featureOrbit 30s linear infinite !important;
+  will-change:transform;
+}
+.hero-art .float-card>span{
+  display:grid;
+  place-items:center;
+  flex:0 0 30px;
+  width:30px;
+  height:30px;
+  border-radius:9px;
+  background:#edf4e9;
+  color:#648a65;
+  font-size:19px;
+}
+.hero-art .card-heart>span{background:#f8eff1;color:#a76f7b}
+.hero-art .card-lungs>span{background:#f5f1e8;color:#a98957}
+.hero-art .float-card b{
+  display:block;
+  color:#233b35;
+  font:700 10px/1.2 Inter,Arial,sans-serif;
+  white-space:nowrap;
+}
+.hero-art .float-card small{
+  display:block;
+  margin-top:4px;
+  color:#839087;
+  font:400 9px/1.2 Inter,Arial,sans-serif;
+  white-space:nowrap;
+}
+.hero-art .card-heart{animation-delay:0s !important}
+.hero-art .card-child{animation-delay:-10s !important}
+.hero-art .card-lungs{animation-delay:-20s !important}
+@keyframes featureOrbit{
+  from{transform:translate(-50%,-50%) rotate(0deg) translateX(var(--orbit-radius)) rotate(0deg)}
+  to{transform:translate(-50%,-50%) rotate(360deg) translateX(var(--orbit-radius)) rotate(-360deg)}
+}
+@media(max-width:760px){
+  .hero-art{
+    --orbit-radius:100px;
+    position:relative;
+    display:block;
+    width:100%;
+    max-width:340px;
+    height:320px;
+    margin:24px auto 28px;
+    right:auto;
+    top:auto;
+    bottom:auto;
+    transform:none;
+    animation:none;
+  }
+  .hero-art .orbit-one{width:214px;height:214px}
+  .hero-art .orbit-two{width:178px;height:178px}
+  .hero-art .orbit-three{width:140px;height:140px}
+  .hero-art .art-core{width:76px;height:76px}
+  .hero-art .tree{font-size:43px}
+  .hero-art .cross{right:8px;top:6px;font-size:20px}
+  .hero-art .float-card{
+    width:112px;
+    min-width:112px;
+    height:54px;
+    min-height:54px;
+    padding:7px 8px;
+    gap:6px;
+    border-radius:9px;
+  }
+  .hero-art .float-card>span{flex-basis:26px;width:26px;height:26px;font-size:16px}
+  .hero-art .float-card b{font-size:9px}
+  .hero-art .float-card small{font-size:8px;margin-top:3px}
+  .hero-art .art-caption{
+    left:50%;
+    bottom:-8px;
+    width:100%;
+    text-align:center;
+    white-space:nowrap;
+    transform:translateX(-50%);
+    z-index:4;
+  }
+  .hero-bottom{margin-top:22px}
+}
+@media(max-width:380px){
+  .hero-art{
+    --orbit-radius:91px;
+    max-width:310px;
+    height:300px;
+  }
+  .hero-art .orbit-one{width:198px;height:198px}
+  .hero-art .orbit-two{width:164px;height:164px}
+  .hero-art .orbit-three{width:132px;height:132px}
+  .hero-art .float-card{width:108px;min-width:108px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-art .float-card{animation:none !important;transform:translate(-50%,-50%) !important}
+}
