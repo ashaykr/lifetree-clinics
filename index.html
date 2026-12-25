@@ -9,12 +9,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2.9">
+  <link rel="stylesheet" href="styles.css?v=3.0">
 </head>
 <body>
   <div class="site-version-banner" role="status">
     <span class="version-dot"></span>
-    SITE UPDATE CHECK · VERSION 2.9 · SERVICES & CLINIC IDENTITY
+    SITE UPDATE CHECK · VERSION 3.0 · OFFICIAL CLINIC LOGOS
   </div>
   <div class="announcement">
     <span class="pulse"></span>
@@ -22,10 +22,7 @@
     <a href="tel:+919194080295">Call +91 91940 80295</a>
   </div>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="The Life Tree Clinics home">
-      <span class="brand-mark tree-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 54V30M32 38C20 37 14 29 13 20c10 0 17 5 19 14M32 33C33 19 41 11 51 9c1 12-5 21-19 24M30 45C20 45 13 40 9 33c10-2 18 2 21 12M34 45c10 0 17-5 21-12-10-2-18 2-21 12" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 55h20" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="7" r="3" fill="#d4ae45"/></svg></span>
-      <span class="brand-copy"><strong>THE LIFE TREE</strong><small>CLINICS · COMPREHENSIVE HEALTHCARE</small></span>
-    </a>
+    <a class="brand official-brand" href="#home" aria-label="The Life Tree Clinics home"><img src="assets/lifetree-main-logo.webp" alt="The Life Tree Clinics — Complete Healthcare Services Under One Roof"></a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav class="nav">
       <a href="#specialties">Specialties</a>
@@ -92,7 +89,7 @@
       </div>
       <div class="clinic-grid">
         <article class="clinic-card cardio">
-          <div class="clinic-top"><span class="clinic-number">01</span><span class="clinic-symbol unit-logo"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 53S8 39 8 22c0-9 12-15 24-2 12-13 24-7 24 2 0 17-24 31-24 31Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M12 32h12l5-10 8 21 5-11h10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+          <div class="clinic-top"><span class="clinic-number">01</span><span class="clinic-symbol unit-logo"><span class="specialty-logo logo-cardio" role="img" aria-label="Cardiology logo"></span></span></div>
           <div class="clinic-label">CARDIOLOGY SERVICES</div>
           <h3>Cardio<span>Nova</span></h3>
           <p>Cardiology and heart care with an interventional cardiology specialist.</p>
@@ -100,7 +97,7 @@
           <a href="#doctors" class="text-link">Meet the doctor <span>→</span></a>
         </article>
         <article class="clinic-card pedia">
-          <div class="clinic-top"><span class="clinic-number">02</span><span class="clinic-symbol unit-logo"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="4"/><path d="M12 53c1-12 9-18 20-18s19 6 20 18M24 18h.1M40 18h.1M27 25q5 5 10 0M10 25c-6 3-6 10 0 13M54 25c6 3 6 10 0 13" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg></span></div>
+          <div class="clinic-top"><span class="clinic-number">02</span><span class="clinic-symbol unit-logo"><span class="specialty-logo logo-pedia" role="img" aria-label="Paediatrics logo"></span></span></div>
           <div class="clinic-label">CHILD & NEWBORN SERVICES</div>
           <h3>Pedia<span>Nova</span></h3>
           <p>Advanced child and newborn care from a consultant paediatrician and neonatologist.</p>
@@ -108,7 +105,7 @@
           <a href="#doctors" class="text-link">Meet the doctor <span>→</span></a>
         </article>
         <article class="clinic-card ortho">
-          <div class="clinic-top"><span class="clinic-number">03</span><span class="clinic-symbol unit-logo"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 8c-5 5-4 12 2 16l7 6-7 8c-4 5-3 12 2 16M44 8c5 5 4 12-2 16l-7 6 7 8c4 5 3 12-2 16" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="m25 30 14 0M25 38l14 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span></div>
+          <div class="clinic-top"><span class="clinic-number">03</span><span class="clinic-symbol unit-logo"><span class="specialty-logo logo-ortho" role="img" aria-label="Orthopaedics logo"></span></span></div>
           <div class="clinic-label">ORTHOPAEDIC SERVICES</div>
           <h3>Orthe<span>on</span></h3>
           <p>Sports injury, arthroscopy, joint preservation and joint replacement care.</p>
@@ -116,7 +113,7 @@
           <a href="#doctors" class="text-link">Meet the doctor <span>→</span></a>
         </article>
         <article class="clinic-card pulmo">
-          <div class="clinic-top"><span class="clinic-number">04</span><span class="clinic-symbol unit-logo"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M31 10v22M33 10v22M30 25c-7-8-10-10-14-7-7 5-10 22-7 31 2 7 10 8 17 3 5-4 5-12 5-19M34 25c7-8 10-10 14-7 7 5 10 22 7 31-2 7-10 8-17 3-5-4-5-12-5-19" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+          <div class="clinic-top"><span class="clinic-number">04</span><span class="clinic-symbol unit-logo"><span class="specialty-logo logo-pulmo" role="img" aria-label="Pulmonology logo"></span></span></div>
           <div class="clinic-label">PULMONOLOGY SERVICES</div>
           <h3>Pulmo<span>Nova</span></h3>
           <p>Respiratory medicine, chest care, diabetes and sleep-disorder expertise.</p>
@@ -212,7 +209,7 @@
     <section class="final-cta"><div class="section-kicker light">WE’RE HERE TO HELP</div><h2>Let’s take care<br>of <em>your tomorrow.</em></h2><a class="button button-light" href="tel:+919194080295">Call +91 91940 80295 <span>↗</span></a></section>
   </main>
 
-  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark"><span>✳</span></span><span class="brand-copy"><strong>THE LIFE TREE</strong><small>CLINICS · COMPREHENSIVE HEALTHCARE</small></span></a><p>Specialist healthcare under one roof.</p><div class="footer-bottom"><span>© <span id="year"></span> The Life Tree Clinics</span><span>754 Lakhanpur, Awadhpuri, GT Road</span><a href="tel:+919194080295">+91 91940 80295</a></div><small class="disclaimer">Doctor schedules are subject to change. Please call to confirm. Website information is not a substitute for medical advice or emergency care.</small></footer>
+  <footer class="footer"><a class="brand footer-brand official-brand" href="#home"><img src="assets/lifetree-main-logo.webp" alt="The Life Tree Clinics — Complete Healthcare Services Under One Roof"></a><p>Specialist healthcare under one roof.</p><div class="footer-bottom"><span>© <span id="year"></span> The Life Tree Clinics</span><span>754 Lakhanpur, Awadhpuri, GT Road</span><a href="tel:+919194080295">+91 91940 80295</a></div><small class="disclaimer">Doctor schedules are subject to change. Please call to confirm. Website information is not a substitute for medical advice or emergency care.</small></footer>
   <script src="script.js"></script>
 </body>
 </html>
