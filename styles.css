@@ -1,0 +1,87 @@
+*{box-sizing:border-box}
+:root{--ink:#142d35;--muted:#6c7c77;--cream:#f6f8f2;--green:#71966f;--line:#dfe7df;--gold:#e2c88f;--serif:Georgia,serif}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;color:var(--ink);font-family:"DM Sans",Arial,sans-serif;background:#fff}
+a{color:inherit;text-decoration:none}
+.announcement{height:36px;background:#102b36;color:#e3ece5;display:flex;align-items:center;justify-content:center;gap:10px;font-size:11px;letter-spacing:.04em}
+.announcement a{color:var(--gold);margin-left:12px;font-weight:700}
+.pulse{width:6px;height:6px;border-radius:50%;background:#b9d6a5;box-shadow:0 0 0 4px #b9d6a522}
+.site-header{height:86px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #edf0eb}
+.brand{display:flex;align-items:center;gap:11px}.brand-mark{width:38px;height:38px;border-radius:50%;background:#eaf2e4;color:#477b5c;display:grid;place-items:center;font-size:25px}
+.brand-copy{display:flex;flex-direction:column;gap:3px}.brand-copy strong{font:800 15px Manrope,sans-serif;letter-spacing:.13em}.brand-copy small{font-size:7px;letter-spacing:.16em;color:#74827a}
+.nav{display:flex;align-items:center;gap:32px;font-size:12px;font-weight:600;color:#536468}.nav a:hover{color:#477b5c}.nav .nav-cta{background:#173640;color:white;padding:14px 18px;border-radius:3px}
+.nav-cta span,.button span{margin-left:12px}.menu-toggle{display:none;border:0;background:none;font-size:23px;color:var(--ink)}
+.hero{min-height:650px;background:#edf3e9;position:relative;overflow:hidden;padding:100px 10vw 70px;display:flex;align-items:center}
+.hero:after{content:"";position:absolute;right:-7%;top:-40%;width:66%;height:170%;border-radius:50%;background:linear-gradient(145deg,#dce9d4,#f5f5e9 68%);opacity:.85}
+.hero-glow{position:absolute;right:11%;top:9%;width:480px;height:480px;border-radius:50%;background:#d5e5ca}
+.hero-content{position:relative;z-index:2;max-width:530px}
+.eyebrow,.section-kicker{font-size:10px;letter-spacing:.2em;font-weight:700;color:#65856d}.eyebrow{display:flex;align-items:center;gap:10px}.eyebrow span{width:22px;height:1px;background:#8cae83}
+h1,h2{font-family:Manrope,sans-serif;letter-spacing:-.055em;font-weight:600}h1{font-size:clamp(52px,6vw,82px);line-height:1.03;margin:26px 0 20px}
+h1 em,h2 em{font-family:var(--serif);font-weight:400;color:#678a69;letter-spacing:-.06em}
+.hero-lede{font-size:16px;line-height:1.8;color:#5f7170;max-width:420px}
+.hero-actions{display:flex;align-items:center;gap:25px;margin-top:32px}
+.button{display:inline-flex;align-items:center;justify-content:center;padding:16px 21px;font-size:12px;font-weight:700;border-radius:3px;transition:.2s}.button:hover{transform:translateY(-2px)}
+.button-primary{background:#173640;color:white;box-shadow:0 9px 20px #17364020}.button-quiet{color:#36524d}
+.hero-proof{display:flex;align-items:center;gap:12px;margin-top:65px}.proof-icon{width:36px;height:36px;background:#dbe9d3;color:#527d5c;border-radius:50%;display:grid;place-items:center}
+.hero-proof strong,.hero-proof small{display:block}.hero-proof strong{font-size:11px}.hero-proof small{font-size:10px;color:#788783;margin-top:4px}
+.hero-art{position:absolute;z-index:2;right:9%;top:11%;width:440px;height:440px;border-radius:50%;display:grid;place-items:center}
+.orbit{position:absolute;border:1px solid #a8c39c88;border-radius:50%}.orbit-one{width:390px;height:390px}.orbit-two{width:300px;height:300px;border-style:dashed}
+.art-core{width:190px;height:190px;border-radius:50%;background:#fff;box-shadow:0 22px 60px #466a4b25;display:grid;place-items:center;position:relative}
+.tree{font-size:90px;color:#6c9871}.cross{position:absolute;right:28px;top:24px;color:#d4b56b;font-size:35px;font-weight:700}
+.float-card{position:absolute;background:#fff;padding:13px 16px;border-radius:7px;box-shadow:0 12px 35px #3a5a4620;display:flex;align-items:center;gap:11px;min-width:155px}
+.float-card>span{font-size:25px;color:#6b9871}.float-card b,.float-card small{display:block}.float-card b{font-size:11px}.float-card small{font-size:9px;color:#82908a;margin-top:3px}
+.card-heart{top:54px;right:0}.card-child{left:-12px;top:180px}.card-lungs{right:4px;bottom:65px}.art-caption{position:absolute;bottom:4px;font:italic 14px var(--serif);color:#6d876d}
+.hero-bottom{position:absolute;z-index:3;bottom:24px;left:10vw;right:10vw;display:flex;justify-content:space-between;font-size:8px;letter-spacing:.18em;color:#809187}
+.section-wrap{padding-left:10vw;padding-right:10vw}.intro{padding-top:115px;padding-bottom:110px}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:end}
+.intro h2,.section-heading h2,.visit h2{font-size:clamp(38px,4.2vw,56px);line-height:1.1;margin:18px 0 0}
+.intro-grid p,.section-heading>p{font-size:14px;line-height:1.9;color:#75817d;max-width:430px;margin:0 0 6px}
+.specialties{background:#f7f8f4;padding-top:95px;padding-bottom:110px}
+.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:45px}.section-heading>p{max-width:270px}
+.clinic-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.clinic-card{min-height:350px;padding:24px 22px;background:white;border:1px solid #e8ece5;position:relative;display:flex;flex-direction:column;transition:.25s}
+.clinic-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px #193c2b12}
+.clinic-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:37px}.clinic-number{font-size:10px;color:#9ba8a0;letter-spacing:.1em}
+.clinic-symbol{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;font-size:25px;background:#eef4e9;color:#658c69}
+.pedia .clinic-symbol{background:#f8eff5;color:#9a5a86}.ortho .clinic-symbol{background:#eff1f8;color:#64779e}.pulmo .clinic-symbol{background:#f8f0e7;color:#b17d4f}
+.clinic-label,.doctor-specialty{font-size:8px;letter-spacing:.16em;font-weight:700;color:#8a9a8f}
+.clinic-card h3{font:700 28px Manrope,sans-serif;letter-spacing:-.06em;margin:9px 0 11px}.clinic-card h3 span{color:#7d9a74}
+.pedia h3 span{color:#a96e98}.ortho h3 span{color:#6e80a4}.pulmo h3 span{color:#bd8958}
+.clinic-card>p{font-size:11px;line-height:1.7;color:#7a8580;margin:0 0 22px;min-height:57px}
+.clinic-meta{border-top:1px solid #edf0eb;padding-top:14px;margin-top:auto;display:flex;flex-direction:column;gap:5px}.clinic-meta span{font-size:9px;color:#99a49d}.clinic-meta strong{font-size:12px}
+.text-link{font-size:10px;font-weight:700;color:#587a60;margin-top:17px;display:inline-flex;gap:10px}
+.doctors{padding-top:105px;padding-bottom:115px}.doctor-list{border-top:1px solid var(--line)}
+.doctor-row{display:grid;grid-template-columns:54px 1fr 150px 42px;gap:22px;align-items:center;padding:25px 0;border-bottom:1px solid var(--line)}
+.doctor-avatar{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font:700 13px Manrope;background:#eaf2e5;color:#5c8662}
+.av2{background:#f7edf4;color:#9b648a}.av3{background:#edf0f7;color:#65789d}.av4{background:#f7efe6;color:#a8794e}
+.doctor-main h3{font:700 19px Manrope;margin:7px 0 5px;letter-spacing:-.03em}.doctor-main p{font-size:11px;color:#7b8781;margin:0;line-height:1.6}
+.doctor-time small,.address-details>span{font-size:8px;letter-spacing:.14em;color:#9aa69e;display:block;margin-bottom:8px}.doctor-time strong{font-size:13px}
+.round-arrow{width:35px;height:35px;border:1px solid #dce5dc;border-radius:50%;display:grid;place-items:center;color:#557c5e}
+.hours-section{background:#173640;color:white;padding:100px 0}
+.hours-inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:10%;align-items:center}.section-kicker.light{color:#a9c69f}
+.hours-inner h2,.final-cta h2{font-size:clamp(42px,4.5vw,60px);line-height:1.08;margin:18px 0}.hours-inner h2 em,.final-cta h2 em{color:#c4d8b5}
+.hours-inner>div:first-child>p{font-size:12px;color:#b6c7c2;line-height:1.8;max-width:330px;margin-bottom:28px}
+.button-light{background:#e5eddb;color:#173640}.hours-table{border-top:1px solid #ffffff36}
+.hours-row{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;gap:12px;padding:22px 0;border-bottom:1px solid #ffffff36}
+.hours-row span{font:600 15px Manrope}.hours-row strong{font-size:13px;color:#e4d2a4}.hours-row i{font-style:normal;font-size:10px;color:#b4c5c0;text-align:right}
+.visit{padding-top:110px;padding-bottom:110px;display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:center}
+.visit-copy>p{font-size:13px;line-height:1.9;color:#75817d;max-width:390px;margin:24px 0}
+.visit-actions{display:flex;align-items:center;gap:22px}.address-card{border:1px solid #e5ebe3;background:#fbfcf9}
+.map-art{height:205px;position:relative;overflow:hidden;background-color:#eaf0e5;background-image:linear-gradient(35deg,transparent 48%,#fff 49%,#fff 52%,transparent 53%),linear-gradient(125deg,transparent 45%,#fff 46%,#fff 49%,transparent 50%),radial-gradient(#cddbc7 1px,transparent 1px);background-size:100% 100%,100% 100%,18px 18px}
+.map-road{position:absolute;background:#fff;border:1px solid #dce5d8;height:22px;width:120%;left:-10%;top:45%;transform:rotate(-17deg)}.road-b{top:56%;transform:rotate(28deg);height:15px}
+.map-pin{position:absolute;top:35%;left:48%;width:38px;height:38px;background:#173640;color:#e4d2a4;border-radius:50% 50% 50% 0;transform:rotate(-45deg);display:grid;place-items:center;box-shadow:0 7px 20px #17364044}
+.map-label{position:absolute;top:17%;left:56%;font-size:8px;letter-spacing:.12em;color:#617e63;background:#ffffffd9;padding:7px}
+.address-details{padding:25px 28px}.address-details strong{font:700 17px/1.5 Manrope}.address-details p{font-size:10px;color:#87938b}.address-details a{font-size:10px;color:#5b805f;font-weight:700}
+.final-cta{text-align:center;background:#294c45;padding:82px 20px;color:white}.final-cta h2{margin:15px 0 27px}
+.footer{padding:45px 10vw 25px;background:#102b36;color:#e4eee6}.footer-brand .brand-mark{background:#29483e;color:#c2d9b7}.footer-brand .brand-copy small{color:#9fb1a8}
+.footer>p{font:italic 14px var(--serif);color:#aebfb5;margin:22px 0 35px}.footer-bottom{border-top:1px solid #ffffff27;padding-top:20px;display:flex;justify-content:space-between;gap:15px;font-size:9px;color:#b3c2ba}.footer-bottom a{color:#e4d2a4}
+.disclaimer{display:block;margin-top:20px;color:#82978c;font-size:9px;line-height:1.6}
+@media(max-width:1000px){.nav{gap:16px}.hero-art{right:2%;transform:scale(.85)}.clinic-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.announcement{font-size:9px}.site-header{height:72px;padding:0 6vw}.menu-toggle{display:block}.nav{display:none;position:absolute;top:72px;left:0;right:0;background:white;padding:20px 6vw 25px;box-shadow:0 15px 20px #102b3612;flex-direction:column;align-items:stretch;gap:20px}.nav.open{display:flex}.nav .nav-cta{text-align:center}
+.hero{padding:75px 7vw 75px;min-height:850px;align-items:flex-start}.hero-content{max-width:100%}.hero-art{top:auto;bottom:70px;right:50%;transform:translateX(50%) scale(.76);transform-origin:center}.hero-bottom{left:7vw;right:7vw;font-size:7px}
+.section-wrap{padding-left:7vw;padding-right:7vw}.intro{padding-top:75px;padding-bottom:75px}.intro-grid,.hours-inner,.visit{grid-template-columns:1fr;gap:25px}.intro-grid p{margin-top:10px}
+.section-heading{align-items:start;flex-direction:column;gap:15px}.clinic-grid{grid-template-columns:1fr 1fr}.clinic-card{padding:18px;min-height:340px}.clinic-card h3{font-size:24px}
+.doctor-row{grid-template-columns:46px 1fr 35px;gap:13px}.doctor-avatar{width:42px;height:42px}.doctor-time{grid-column:2;grid-row:2;margin-top:-8px}.round-arrow{grid-column:3;grid-row:1}.doctor-main p{font-size:10px}
+.hours-section{padding:75px 0}.hours-row{grid-template-columns:1fr 1fr}.hours-row i{grid-column:1/-1;text-align:left;margin-top:-5px}
+.visit{padding-top:75px;padding-bottom:75px}.footer{padding:40px 7vw 25px}.footer-bottom{flex-direction:column}.visit-actions{align-items:flex-start;flex-direction:column;gap:14px}}
+@media(max-width:420px){.clinic-grid{grid-template-columns:1fr}.clinic-card{min-height:300px}.hero-art{transform:translateX(50%) scale(.65);bottom:35px}.hero{min-height:790px}.hero-actions{gap:12px}.button{padding:14px 16px}.brand-copy strong{font-size:13px}.brand-copy small{font-size:6px}}
