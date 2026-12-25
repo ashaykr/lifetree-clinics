@@ -2222,3 +2222,37 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
   .hero-visual .organic-art{display:block!important;visibility:visible!important;opacity:1!important;width:100%;max-width:560px;height:auto}
 }
 .specialty-logo{visibility:visible!important;opacity:1!important}
+
+
+/* VERSION 3.0 FIX — show the organic hero artwork on mobile as well */
+@media (max-width:760px){
+  .hero-visual{
+    display:flex!important;
+    visibility:visible!important;
+    opacity:1!important;
+    width:100%!important;
+    max-width:360px!important;
+    height:auto!important;
+    min-height:0!important;
+    max-height:none!important;
+    margin:18px auto 0!important;
+    padding:0!important;
+    overflow:visible!important;
+    background:transparent!important;
+  }
+  .hero-visual .organic-art{
+    display:block!important;
+    visibility:visible!important;
+    opacity:1!important;
+    width:100%!important;
+    max-width:360px!important;
+    height:auto!important;
+    max-height:none!important;
+    animation:none!important;
+  }
+  .hero-visual .organic-shadow{display:none!important}
+}
+@media (max-width:390px){
+  .hero-visual{max-width:310px!important}
+  .hero-visual .organic-art{max-width:310px!important}
+}
