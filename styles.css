@@ -416,3 +416,79 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
     flex-basis:8px;
   }
 }
+
+
+/* Version 1.2 — consistent hero feature tiles and gentle independent rotation */
+.float-card{
+  box-sizing:border-box;
+  width:178px;
+  min-width:178px;
+  min-height:68px;
+  padding:12px 15px;
+  border:1px solid #edf1e9;
+  border-radius:10px;
+  transform-origin:center;
+  transition:box-shadow .25s ease,background .25s ease;
+}
+.float-card b{font-size:12px;white-space:nowrap}
+.float-card small{font-size:10px;white-space:nowrap}
+.card-heart{rotate:0deg;animation:floatIn .8s ease .35s both,gentleFloat 6s ease-in-out 1s infinite,heartTileTilt 7s ease-in-out 1.2s infinite}
+.card-child{rotate:0deg;animation:floatIn .8s ease .5s both,gentleFloat 6.5s ease-in-out 1.4s infinite,littleTileTilt 8s ease-in-out 1.5s infinite}
+.card-lungs{rotate:0deg}
+@keyframes heartTileTilt{
+  0%,100%{rotate:0deg}
+  25%{rotate:1.5deg}
+  70%{rotate:-1.5deg}
+}
+@keyframes littleTileTilt{
+  0%,100%{rotate:0deg}
+  30%{rotate:-1.5deg}
+  75%{rotate:1.5deg}
+}
+
+/* Mobile: reserve separate space for each floating tile so none collides with the centre mark */
+@media(max-width:600px){
+  .hero-art{
+    width:100%;
+    max-width:360px;
+    height:330px;
+    margin:24px auto 24px;
+    overflow:visible;
+  }
+  .orbit-one{width:250px;height:250px}
+  .orbit-two{width:195px;height:195px}
+  .art-core{width:116px;height:116px}
+  .tree{font-size:57px}
+  .cross{right:16px;top:13px;font-size:25px}
+  .float-card{
+    width:148px;
+    min-width:148px;
+    min-height:60px;
+    padding:9px 11px;
+    gap:8px;
+    border-radius:9px;
+    box-shadow:0 8px 22px #3a5a4618;
+  }
+  .float-card>span{font-size:21px}
+  .float-card b{font-size:11px}
+  .float-card small{font-size:9px;margin-top:2px}
+  .card-heart{top:0;right:0}
+  .card-child{top:0;left:0}
+  .card-lungs{right:0;bottom:0}
+  .art-caption{bottom:-17px;font-size:11px}
+  .hero-bottom{margin-top:24px}
+}
+@media(max-width:380px){
+  .hero-art{max-width:330px;height:320px}
+  .float-card{width:138px;min-width:138px;padding:8px 9px}
+  .card-lungs{bottom:0}
+}
+@media(hover:none) and (pointer:coarse){
+  .float-card:active{
+    box-shadow:0 12px 26px #3a5a4625;
+    scale:1.025;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .card-heart,.card-child{animation:none}
+}
