@@ -340,3 +340,39 @@ body{font-family:Inter,"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antiali
 @media(prefers-reduced-motion:reduce){
   .clinic-card{transition:none !important}
 }
+
+
+/* Phone-first clinic tiles: clean single-column cards and no sticky hover states */
+@media(max-width:600px){
+  .clinic-grid{
+    grid-template-columns:minmax(0,1fr);
+    gap:14px;
+  }
+  .clinic-card{
+    min-height:0;
+    padding:22px 20px;
+    transform:none !important;
+    box-shadow:0 4px 16px #193c2b08;
+    transition:border-color .2s ease,box-shadow .2s ease !important;
+  }
+  .clinic-card:hover,
+  .clinic-card:focus-within{
+    transform:none !important;
+    box-shadow:0 4px 16px #193c2b08;
+  }
+  .clinic-top{margin-bottom:22px}
+  .clinic-card>p{min-height:0;margin-bottom:18px}
+  .clinic-meta{padding-top:12px}
+  .clinic-card.reveal{
+    opacity:1;
+    transform:none !important;
+    transition:none !important;
+  }
+}
+@media(hover:none) and (pointer:coarse){
+  .clinic-card:hover,
+  .clinic-card:focus-within{
+    transform:none !important;
+    box-shadow:0 4px 16px #193c2b08;
+  }
+}
