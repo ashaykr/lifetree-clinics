@@ -1,0 +1,7 @@
+node_modules/
+dist/
+v2-light-tree/
+.env
+.env.*
+.DS_Store
+*.log
